@@ -1,5 +1,6 @@
-#Code For Incheon's WIKI 
+#Code For Incheon 
 ![code for incheon](http://tech.eventdirectory.kr/wp-content/uploads/2015/07/%EC%BA%A1%EC%B2%98_2015_07_07_21_51_33_948.png)
+
 ##Code For
 ![code for all](http://codeforall.org/images/code_for_all_logo.png)
 CODE FOR ('코드포') 커뮤니티는 지역사회 발전을 위해 모인 시민들의 커뮤니티입니다.
@@ -15,7 +16,7 @@ CODE FOR ('코드포') 커뮤니티는 지역사회 발전을 위해 모인 시�
 
 ###When We Meet? 
 
-##Code For Incheon's Project
+##Code For Incheon Project
 1. 화장실 프로젝트 :) (가칭)
 
 
@@ -28,7 +29,3 @@ CODE FOR ('코드포') 커뮤니티는 지역사회 발전을 위해 모인 시�
 [FaceBook](https://www.facebook.com/groups/codeforincheon/)
 [GitHub](https://github.com/codeforincheon/)
 [CodeNamu](http://codenamu.org/)
-
-
-
-##code for seoul
