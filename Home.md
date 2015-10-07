@@ -1,6 +1,5 @@
 #Code For Incheon 
-![code for incheon](http://s2.postimg.org/77xfuwtah/codefor.png)
-
+[TOC]
 ##Code For
 ![code for all](http://s22.postimg.org/70uolmvwx/codef_for_all.png)
 
@@ -10,6 +9,8 @@ CODE FOR ('코드포') 커뮤니티는 지역사회 발전을 위해 모인 시�
 국내에는 Code for Seoul이 협력을 함께하고 있습니다.
 
 ##Code For Incheon
+![code for incheon](http://s2.postimg.org/77xfuwtah/codefor.png)
+
 도시의 여러 문제를 해결하기 위해 모인 인천 시민들의 자발적인 프로젝트 그룹입니다.
 2015년 5월 1일 1명의 멤버로 시작해, 현재(2015년 9월) 30명 이상의 시민들이 함께 활동하고 있습니다.
 매주 핵나잇(Hack night)을 통해 한자리에 모여 개발, 디자인, 기획 등을 논의하고 개인의 흥미와 관심에 따라
