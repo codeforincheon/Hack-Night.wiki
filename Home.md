@@ -16,13 +16,12 @@ CODE FOR ('코드포') 커뮤니티는 지역사회 발전을 위해 모인 시�
 매주 핵나잇(Hack night)을 통해 한자리에 모여 개발, 디자인, 기획 등을 논의하고 개인의 흥미와 관심에 따라
 여러 멋진 프로젝트를 만들어 갑니다. 코드포인천은 누구에게나 열려있습니다!
 
-###When We Meet? 
-
 ##Code For Incheon Project
 1. 화장실 프로젝트 :) (가칭)
 
+##When We Meet? 
+매주 수요일 20:00 Cafe Urban 3-23 (3-23 Songdo-dong, Yeonsu-gu, Incheon, South Korea)
 
-##
 
 ##관련링크
 [Code For Seoul Slack](https://codeforseoul.slack.com/messages/general/)
