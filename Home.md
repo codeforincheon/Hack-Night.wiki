@@ -3,6 +3,7 @@
 
 ##Code For
 ![code for all](http://s22.postimg.org/70uolmvwx/codef_for_all.png)
+
 CODE FOR ('코드포') 커뮤니티는 지역사회 발전을 위해 모인 시민들의 커뮤니티입니다.
 대한민국을 포함하여 미국, 독일, 일본 등 약 11개국의 80여 도시들이 Code for All이라는 이름으로 네트워킹 및 협력을 하고 있습니다.
 개발자와 디자이너들이 주활동가로 있으며 오픈 데이터, 오픈 소스 프로젝트를 기본으로 하고 있습니다.
@@ -24,8 +25,13 @@ CODE FOR ('코드포') 커뮤니티는 지역사회 발전을 위해 모인 시�
 
 ##관련링크
 [Code For Seoul Slack](https://codeforseoul.slack.com/messages/general/)
+
 [Code For Seoul Slack](https://codeforseoul.slack.com/messages/code-for-incheon/)
+
 [MeetUp](www.meetup.com/Civic-Hackers-Incheon/)
+
 [FaceBook](https://www.facebook.com/groups/codeforincheon/)
+
 [GitHub](https://github.com/codeforincheon/)
+
 [CodeNamu](http://codenamu.org/)
